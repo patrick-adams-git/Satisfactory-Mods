@@ -1,0 +1,14 @@
+{
+  "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_CDO.json",
+  "Class": "/Game/FactoryGame/Buildable/Factory/StorageContainerMk1/Build_StorageContainerMk1.Build_StorageContainerMk1_C",
+  "Edits": [
+    {
+      "Property": "mInventorySizeX",
+      "Value": 10
+    },
+    {
+      "Property": "mInventorySizeY",
+      "Value": 10
+    }
+  ]
+}
